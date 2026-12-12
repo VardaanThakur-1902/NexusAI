@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.11.2" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 36"
+            oldString="35"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="15"
+            column="9"
+            startOffset="291"
+            endLine="15"
+            endColumn="23"
+            endOffset="305"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 8.11.2 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="8.11.2"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="15"
+            endOffset="25"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdkVersion` than 35 is available: 36">
+        <fix-replace
+            description="Set compileSdkVersion to 36"
+            oldString="35"
+            replacement="36"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="10"
+            column="5"
+            startOffset="184"
+            endLine="10"
+            endColumn="20"
+            endOffset="199"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.16.0 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.16.0"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="4"
+            column="11"
+            startOffset="54"
+            endLine="4"
+            endColumn="19"
+            endOffset="62"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.2.1 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.2.1"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="6"
+            column="16"
+            startOffset="95"
+            endLine="6"
+            endColumn="23"
+            endOffset="102"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.6.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.6.1"
+            replacement="3.7.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="7"
+            column="16"
+            startOffset="118"
+            endLine="7"
+            endColumn="23"
+            endOffset="125"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.9.1 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.9.1"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="8"
+            column="23"
+            startOffset="148"
+            endLine="8"
+            endColumn="30"
+            endOffset="155"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.9.1 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.9.1"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="8"
+            column="23"
+            startOffset="148"
+            endLine="8"
+            endColumn="30"
+            endOffset="155"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.9.1 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.9.1"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="8"
+            column="23"
+            startOffset="148"
+            endLine="8"
+            endColumn="30"
+            endOffset="155"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.9.1 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.9.1"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="8"
+            column="23"
+            startOffset="148"
+            endLine="8"
+            endColumn="30"
+            endOffset="155"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.activity:activity-compose than 1.10.1 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.10.1"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="9"
+            column="19"
+            startOffset="174"
+            endLine="9"
+            endColumn="27"
+            endOffset="182"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2024.09.00"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="10"
+            column="14"
+            startOffset="196"
+            endLine="10"
+            endColumn="26"
+            endOffset="208"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="101"
+            column="9"
+            startOffset="2577"
+            endLine="101"
+            endColumn="62"
+            endOffset="2630"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.squareup.okhttp3:mockwebserver than 4.12.0 is available: 5.5.1">
+        <fix-replace
+            description="Change to 5.5.1"
+            family="Update versions"
+            oldString="4.12.0"
+            replacement="5.5.1"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="105"
+            column="9"
+            startOffset="2670"
+            endLine="105"
+            endColumn="52"
+            endOffset="2713"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.android than 2.0.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.0.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.0.21 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.0.21"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="35"
+            endLine="3"
+            endColumn="18"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.squareup.retrofit2:converter-gson than 2.11.0 is available: 3.0.0">
+        <fix-replace
+            description="Change to 3.0.0"
+            family="Update versions"
+            oldString="2.11.0"
+            replacement="3.0.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="11"
+            column="12"
+            startOffset="220"
+            endLine="11"
+            endColumn="20"
+            endOffset="228"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.squareup.retrofit2:retrofit than 2.11.0 is available: 3.0.0">
+        <fix-replace
+            description="Change to 3.0.0"
+            family="Update versions"
+            oldString="2.11.0"
+            replacement="3.0.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="11"
+            column="12"
+            startOffset="220"
+            endLine="11"
+            endColumn="20"
+            endOffset="228"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.squareup.okhttp3:logging-interceptor than 4.12.0 is available: 5.5.1">
+        <fix-replace
+            description="Change to 5.5.1"
+            family="Update versions"
+            oldString="4.12.0"
+            replacement="5.5.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="12"
+            column="10"
+            startOffset="238"
+            endLine="12"
+            endColumn="18"
+            endOffset="246"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.squareup.okhttp3:okhttp than 4.12.0 is available: 5.5.1">
+        <fix-replace
+            description="Change to 5.5.1"
+            family="Update versions"
+            oldString="4.12.0"
+            replacement="5.5.1"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="12"
+            column="10"
+            startOffset="238"
+            endLine="12"
+            endColumn="18"
+            endOffset="246"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+            line="13"
+            column="14"
+            startOffset="260"
+            endLine="13"
+            endColumn="21"
+            endOffset="267"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use the existing version catalog reference (`libs.junit`) instead">
+        <fix-replace
+            description="Replace with existing version catalog reference `junit`"
+            robot="true"
+            independent="true"
+            replacement="libs.junit"
+            priority="0">
+            <range
+                file="${:app*projectDir}/build.gradle.kts"
+                startOffset="2517"
+                endOffset="2537"/>
+        </fix-replace>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="97"
+            column="9"
+            startOffset="2517"
+            endLine="97"
+            endColumn="29"
+            endOffset="2537"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for jetbrains-kotlinx-coroutines-test"
+            robot="true">
+            <fix-replace
+                description="Replace with kotlinxCoroutinesTestVersion = &quot;1.9.0&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="kotlinxCoroutinesTestVersion = &quot;1.9.0&quot;&#xA;"
+                priority="0">
+                <range
+                    file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+                    startOffset="126"
+                    endOffset="126"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with jetbrains-kotlinx-coroutines-test = { module = &quot;org.jetbrains.kotlinx:kotlinx-coroutines-test&quot;, version.ref = &quot;kotlinxCoroutinesTestVersion&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="jetbrains-kotlinx-coroutines-test = { module = &quot;org.jetbrains.kotlinx:kotlinx-coroutines-test&quot;, version.ref = &quot;kotlinxCoroutinesTestVersion&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+                    startOffset="373"
+                    endOffset="373"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.jetbrains.kotlinx.coroutines.test"
+                robot="true"
+                replacement="libs.jetbrains.kotlinx.coroutines.test"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="2577"
+                    endOffset="2630"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="101"
+            column="9"
+            startOffset="2577"
+            endLine="101"
+            endColumn="62"
+            endOffset="2630"/>
+    </incident>
+
+    <incident
+        id="UseTomlInstead"
+        severity="warning"
+        message="Use version catalog instead">
+        <fix-composite
+            description="Replace with new library catalog declaration for okhttp3-mockwebserver"
+            robot="true">
+            <fix-replace
+                description="Replace with mockwebserverVersion = &quot;4.12.0&quot;..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="mockwebserverVersion = &quot;4.12.0&quot;&#xA;"
+                priority="0">
+                <range
+                    file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+                    startOffset="209"
+                    endOffset="209"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with okhttp3-mockwebserver = { module = &quot;com.squareup.okhttp3:mockwebserver&quot;, version.ref = &quot;mockwebserverVersion&quot; }..."
+                robot="true"
+                oldString="_lint_insert_begin_"
+                replacement="okhttp3-mockwebserver = { module = &quot;com.squareup.okhttp3:mockwebserver&quot;, version.ref = &quot;mockwebserverVersion&quot; }&#xA;"
+                priority="0">
+                <range
+                    file="$HOME/Desktop/projects/NexusAI/android/gradle/libs.versions.toml"
+                    startOffset="1576"
+                    endOffset="1576"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with libs.okhttp3.mockwebserver"
+                robot="true"
+                replacement="libs.okhttp3.mockwebserver"
+                priority="0">
+                <range
+                    file="${:app*projectDir}/build.gradle.kts"
+                    startOffset="2670"
+                    endOffset="2713"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="105"
+            column="9"
+            startOffset="2670"
+            endLine="105"
+            endColumn="52"
+            endOffset="2713"/>
+    </incident>
+
+</incidents>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nexusai.app.data.HealthApiTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-12T18:53:40.467Z" hostname="VARDAAN" time="0.995">
+  <properties/>
+  <testcase name="health endpoint parses successful response" classname="com.nexusai.app.data.HealthApiTest" time="0.995"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

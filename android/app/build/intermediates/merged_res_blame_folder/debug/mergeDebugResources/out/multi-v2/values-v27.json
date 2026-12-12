@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.nexusai.app-mergeDebugResources-46:/values-v27/values-v27.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\arvin\\Desktop\\projects\\NexusAI\\android\\app\\src\\main\\res\\values-v27\\styles.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "19",
+                        "endLines": "15",
+                        "endColumns": "12",
+                        "endOffsets": "458"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "14",
+                        "endColumns": "12",
+                        "endOffsets": "473"
+                    }
+                }
+            ]
+        }
+    ]
+}

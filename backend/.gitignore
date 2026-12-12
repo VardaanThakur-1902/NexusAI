@@ -1,0 +1,37 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Android
+.gradle/
+.idea/
+local.properties
+**/build/
+*.apk
+*.aab
+
+# Spring Boot
+**/target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.iml
+
+# Database backups
+*.dump
+*.backup
